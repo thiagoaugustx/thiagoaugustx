@@ -16,7 +16,7 @@
   <g font-family="Consolas, 'Liberation Mono', monospace" font-size="14" fill="#E6EDF3">
     <text x="510" y="86"><tspan fill="#79B8FF">const</tspan> developer = {</text>
     <text x="523" y="110">frontend: <tspan fill="#8DDB8C">'HTML, CSS, JS'</tspan>,</text>
-    <text x="523" y="134">backend: <tspan fill="#8DDB8C">'Python, Django'</tspan>,</text>
+    <text x="523" y="134">backend: <tspan fill="#8DDB8C">'Python'</tspan>,</text>
     <text x="523" y="158">focus: <tspan fill="#8DDB8C">'Full Stack'</tspan></text>
     <text x="510" y="182">};</text>
   </g>
