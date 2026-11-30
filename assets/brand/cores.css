@@ -1,0 +1,13 @@
+/* Thiago Augusto | Identidade visual v2 */
+:root {
+  --brand-cyan: #26C6E5;
+  --brand-blue: #328CF4;
+  --brand-violet: #6948F5;
+  --brand-navy: #080F1E;
+  --brand-graphite: #141E30;
+  --brand-slate: #94A3B8;
+  --brand-offwhite: #F5F7FA;
+  --brand-gradient: linear-gradient(135deg, #26C6E5, #328CF4 52%, #6948F5);
+  --font-brand: Lato, Arial, sans-serif;
+  --font-mono: "DejaVu Sans Mono", monospace;
+}

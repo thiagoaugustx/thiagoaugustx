@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="722" height="245" viewBox="0 0 722 245" role="img" aria-label="UNINTER — Engenharia de Software — Bacharelado — 2024 até o presente — Em andamento">
   <title>Graduação — Engenharia de Software na UNINTER</title>
-  <rect width="722" height="245" rx="13" fill="#101820"/>
+  <rect width="722" height="245" rx="13" fill="#141E30"/>
   <defs><clipPath id="uninter-logo-clip"><rect x="36" y="28" width="232" height="190"/></clipPath></defs>
   <g clip-path="url(#uninter-logo-clip)">
   <g transform="translate(62 48) scale(0.36) translate(-81.9646 -158.5462)">
@@ -170,18 +170,18 @@
   </g>
   </g>
   </g>
-  <line x1="277" y1="43" x2="277" y2="201" stroke="#263442" stroke-width="1"/>
-  <rect x="312" y="46" width="28" height="3" rx="1.5" fill="#35C9A5"/>
-  <text x="350" y="51" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#35C9A5">GRADUAÇÃO</text>
-  <text x="312" y="90" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#E6EDF3">Engenharia de Software</text>
-  <text x="312" y="118" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#A8B5C0">Centro Universitário Internacional — UNINTER</text>
-  <rect x="312" y="139" width="143" height="32" rx="16" fill="#101820" stroke="#2185E9"/>
-  <path d="m329 147 12 5-12 5-12-5 12-5z m-8 9v5q8 6 16 0v-5" fill="none" stroke="#2185E9" stroke-width="1.7" stroke-linejoin="round"/>
-  <text x="393" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#E6EDF3">Bacharelado</text>
-  <rect x="312" y="187" width="139" height="32" rx="16" fill="#101820" stroke="#35C9A5"/>
-  <path d="M327 197v12" stroke="#35C9A5" stroke-width="2" stroke-linecap="round"/>
-  <text x="389" y="208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#E6EDF3">2024 – Atual</text>
-  <rect x="463" y="187" width="166" height="32" rx="16" fill="#101820" stroke="#35C9A5"/>
+  <line x1="277" y1="43" x2="277" y2="201" stroke="#94A3B8" stroke-opacity=".3" stroke-width="1"/>
+  <rect x="312" y="46" width="28" height="3" rx="1.5" fill="#26C6E5"/>
+  <text x="350" y="51" font-family="Lato, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#26C6E5">GRADUAÇÃO</text>
+  <text x="312" y="90" font-family="Lato, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#F5F7FA">Engenharia de Software</text>
+  <text x="312" y="118" font-family="Lato, Arial, Helvetica, sans-serif" font-size="14" fill="#94A3B8">Centro Universitário Internacional — UNINTER</text>
+  <rect x="312" y="139" width="143" height="32" rx="16" fill="#080F1E" stroke="#328CF4"/>
+  <path d="m329 147 12 5-12 5-12-5 12-5z m-8 9v5q8 6 16 0v-5" fill="none" stroke="#328CF4" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="393" y="160" text-anchor="middle" font-family="Lato, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">Bacharelado</text>
+  <rect x="312" y="187" width="139" height="32" rx="16" fill="#080F1E" stroke="#26C6E5"/>
+  <path d="M327 197v12" stroke="#26C6E5" stroke-width="2" stroke-linecap="round"/>
+  <text x="389" y="208" text-anchor="middle" font-family="Lato, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">2024 – Atual</text>
+  <rect x="463" y="187" width="166" height="32" rx="16" fill="#080F1E" stroke="#26C6E5"/>
   <circle cx="482" cy="203" r="5.5" fill="#22C55E"/>
-  <text x="551" y="208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#E6EDF3">Em andamento</text>
+  <text x="551" y="208" text-anchor="middle" font-family="Lato, Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">Em andamento</text>
 </svg>
