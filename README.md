@@ -1,6 +1,6 @@
 <!-- BANNER PRINCIPAL -->
 <p align="center">
-  <img src="./assets/banner.svg?v=6" alt="Thiago Augusto — Desenvolvedor Web e graduando em Engenharia de Software. Front-end: HTML, CSS e JavaScript. Back-end: Python e Django. Foco: Full Stack." width="100%"/>
+  <img src="./assets/banner.svg?v=7" alt="Thiago Augusto — Desenvolvedor Web e graduando em Engenharia de Software. Front-end: HTML, CSS e JavaScript. Back-end: Python e Django. Foco: Full Stack." width="100%"/>
 </p>
 
 **Desenvolvedor Web · Graduando em Engenharia de Software · Desenvolvimento Full Stack em evolução**
